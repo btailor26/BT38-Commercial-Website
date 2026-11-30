@@ -18,7 +18,7 @@ Initial findings and the read-only schema audit are in `audits/2026-11-30-accoun
 
 The four fixed offers and complete 72-row comparison are extracted from the approved public pricing source during the build, then consumed by customer Products and checkout: Audit £99, Essential £4,999, Connected £9,999, Complete Bespoke £19,999. Custom work uses the existing quotation journey. Technical support requires a verified owned payment on the server. Support prices remain subject to an approved scoped quotation; the preview's illustrative support price does not create a new commercial offer.
 
-Requirements reuse the customer's company/email, prefill the contact and telephone, and update the existing enquiry plus optional owned order link. Actual stored paid invoices can be downloaded as PDFs. No invoice or support entitlement is created from a browser success URL or unverified payment claim.
+Requirements reuse the customer's company/email, prefill the contact and telephone, and update the existing enquiry plus optional owned order link. Actual stored paid invoices can be downloaded as PDFs. Existing support-ticket history and replies remain available through Messages and the existing support URL. Opening history retrieves it once; committed support events patch the affected ticket without exposing another account or replacing an active draft. New technical-support submissions remain payment-gated. No invoice or support entitlement is created from a browser success URL or unverified payment claim.
 
 ## Permission matrix
 
@@ -55,7 +55,7 @@ Existing agreements, acceptance hashes, quotation versions, checkout orders, pai
 
 ## Events, performance and privacy
 
-Nonadministrator sales queries target the authenticated owner. Profile, project and billing changes use the existing push stream; billing events request the affected order by ID and replace that row. Partner lead events patch the affected row/counters. Search and filters use session data. No new timers, continuous polling, background import service or full-dataset refresh was added. Existing stream heartbeat comments are transport keepalives, not database queries.
+Nonadministrator sales queries target the authenticated owner. Profile, project, support and billing changes use the existing push stream; billing events request the affected order by ID and replace that row. Partner lead events patch the affected row/counters. Search and filters use session data. No new timers, continuous polling, background import service or full-dataset refresh was added. Existing stream heartbeat comments are transport keepalives, not database queries.
 
 Logical cleanup preserves permanent records and financial history: unanswered leads after three recorded unsuccessful attempts over a month and old unsuccessful leads after three months are excluded at authorised workspace/event projection. Cleanup does not delete records or cancel commission. There is no scheduled database sweep.
 
