@@ -2,7 +2,7 @@
 import {readFile,mkdir,writeFile} from 'node:fs/promises';import {createHash} from 'node:crypto';import {parse} from 'parse5';
 const manifest=JSON.parse(await readFile('frontend/manifest.json','utf8')),pages={},assets={};
 for(const [route,page]of Object.entries(manifest.pages))pages[route]=await readFile(page.file,'utf8');
-const definitions={...manifest.assets};for(const [name,mime]of [['public.css','text/css'],['public-bindings.css','text/css'],['public.js','application/javascript'],['carousel.js','application/javascript'],['chat.js','application/javascript']])definitions['/assets/'+name]={file:'frontend/'+name,mime:mime+'; charset=utf-8'};
+const definitions={...manifest.assets};for(const [name,mime]of [['account.css','text/css'],['public.css','text/css'],['public-bindings.css','text/css'],['public.js','application/javascript'],['carousel.js','application/javascript'],['chat.js','application/javascript']])definitions['/assets/'+name]={file:'frontend/'+name,mime:mime+'; charset=utf-8'};
 for(const [route,asset]of Object.entries(definitions)){const bytes=await readFile(asset.file),sha=createHash('sha256').update(bytes).digest('hex');if(asset.sha256&&asset.sha256!==sha)throw Error('Approved asset integrity mismatch: '+asset.file);assets[route]={mime:asset.mime,base64:bytes.toString('base64'),sha256:sha};}
 const attr=(n,key)=>n.attrs?.find(a=>a.name===key)?.value;
 const walk=(n,predicate)=>[...(predicate(n)?[n]:[]),...(n.childNodes||[]).flatMap(c=>walk(c,predicate))];

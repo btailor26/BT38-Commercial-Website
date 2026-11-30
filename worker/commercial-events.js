@@ -4,12 +4,13 @@ const localListeners=new Set();
 export const visibleTo=(event,user,admin)=>admin||event.kind==='programme'||event.audience?.includes(user);
 export async function scan(store,prefix,startAfter){let result=[],cursor;do{const p=await store.list({prefix,cursor,...(startAfter?{startAfter}:{})});for(const o of p.objects){const item=await store.get(o.key);if(item)result.push(await item.json());}cursor=p.truncated?p.cursor:undefined;}while(cursor);return result;}
 async function makeEvent(target,key,value){
- if(!/^(messages\/(items|read|threads)\/|records\/enquiry\/|referrals\/(ledger|applications|documents|agreements|agreement-templates)\/|referrals\/settings\.json$)/.test(key))return null;
+ if(!/^(customers\/(accounts|onboarding)\/|checkout\/(orders|invoices)\/|referrals\/profiles\/|messages\/(items|read|threads)\/|records\/enquiry\/|referrals\/(ledger|applications|documents|agreements|agreement-templates)\/|referrals\/settings\.json$)/.test(key))return null;
  const item=JSON.parse(value),audience=[];let referral=item;
  if(key.startsWith('referrals/ledger/')){const obj=await target.get('records/enquiry/'+item.enquiry_id+'.json');referral=obj?await obj.json():{};const p=item.code?await target.get('referrals/partners/'+item.code+'.json'):null;if(p)audience.push((await p.json()).owner);}
- if(item.owner&&/^(messages\/)/.test(key))audience.push(item.owner);if(item.partner_owner&&key.startsWith('messages/'))audience.push(item.partner_owner);
+ if(item.owner&&/^(messages\/|customers\/|checkout\/orders\/|referrals\/profiles\/)/.test(key))audience.push(item.owner);if(item.partner_owner&&key.startsWith('messages/'))audience.push(item.partner_owner);
  if(item.owner&&/^(referrals\/applications\/|referrals\/documents\/|referrals\/agreements\/)/.test(key))audience.push(item.owner);if(referral.referral?.owner)audience.push(referral.referral.owner);if(referral.customer_owner)audience.push(referral.customer_owner);
- const event={id:crypto.randomUUID(),date:new Date().toISOString(),key,referral_id:referral.id||null,audience:[...new Set(audience)],kind:key.startsWith('referrals/agreements/')?'agreement':key.startsWith('referrals/agreement-templates/')?'agreement_template':key.startsWith('messages/read/')?'message_read':key.startsWith('messages/items/')?'message':key.startsWith('messages/threads/')?'conversation':key==='referrals/settings.json'?'programme':key.startsWith('referrals/ledger/')?'commission':key.startsWith('referrals/applications/')?'application':key.startsWith('referrals/documents/')?'document':'referral'};
+ if(key.startsWith('checkout/invoices/')){const o=await target.get('checkout/orders/'+key.split('/').at(-1));if(o)audience.push((await o.json()).owner);}
+ const event={id:crypto.randomUUID(),date:new Date().toISOString(),key,referral_id:referral.id||null,audience:[...new Set(audience)],kind:key.startsWith('customers/accounts/')?'customer_profile':key.startsWith('customers/onboarding/')?'customer_requirements':key.startsWith('checkout/orders/')?'customer_order':key.startsWith('checkout/invoices/')?'customer_invoice':key.startsWith('referrals/profiles/')?'partner_profile':key.startsWith('referrals/agreements/')?'agreement':key.startsWith('referrals/agreement-templates/')?'agreement_template':key.startsWith('messages/read/')?'message_read':key.startsWith('messages/items/')?'message':key.startsWith('messages/threads/')?'conversation':key==='referrals/settings.json'?'programme':key.startsWith('referrals/ledger/')?'commission':key.startsWith('referrals/applications/')?'application':key.startsWith('referrals/documents/')?'document':'referral'};
  return {key:'referrals/events/'+event.date+'-'+event.id+'.json',body:JSON.stringify(event),event};
 }
 export function eventStore(store){if(!store)return store;return new Proxy(store,{get(target,name){
@@ -18,7 +19,7 @@ export function eventStore(store){if(!store)return store;return new Proxy(store,
  return ok;
  };
  if(name!=='put'){const value=target[name];return typeof value==='function'?value.bind(target):value;}
- return async(key,value,options)=>{if(!/^(messages\/(items|read)\/|records\/enquiry\/|referrals\/(ledger|applications|documents|agreements|agreement-templates)\/|referrals\/settings\.json$)/.test(key))return target.put(key,value,options);
+ return async(key,value,options)=>{if(!/^(customers\/(accounts|onboarding)\/|checkout\/(orders|invoices)\/|referrals\/profiles\/|messages\/(items|read)\/|records\/enquiry\/|referrals\/(ledger|applications|documents|agreements|agreement-templates)\/|referrals\/settings\.json$)/.test(key))return target.put(key,value,options);
  const saved=await makeEvent(target,key,value);let result;
  if(target.commitWithEvent)result=await target.commitWithEvent(key,value,options,saved.key,saved.body);else{result=await target.put(key,value,options);if(result!==null){await target.put(saved.key,saved.body);for(const fn of localListeners)fn(saved.event);}}
  return result;};

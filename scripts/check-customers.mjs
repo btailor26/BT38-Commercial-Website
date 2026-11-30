@@ -17,6 +17,9 @@ let d=await (await call('/api/customer/account')).json();assert.equal(d.profile.
 assert.equal((await (await call('/api/customer/account','GET',null,'bob')).json()).profile,null);
 assert.equal((await call('/api/customer/onboarding','POST',{brand_name:'Example Brand',platforms:'Amazon, eBay',requirements:'Connect our existing workflow'})).status,200);
 d=await (await call('/api/customer/account')).json();assert.equal(d.onboarding.brand_name,'Example Brand');assert.equal(d.onboarding.stage,'Requirements received');
+// Technical support is now an explicit verified-payment entitlement.
+assert.equal((await call('/api/customer/support','POST',{id:crypto.randomUUID(),subject:'Unpaid',message:'Must remain locked'})).status,403);
+const eligibilityHash=Array.from(new Uint8Array(await crypto.subtle.digest('SHA-256',new TextEncoder().encode('alice'))),b=>b.toString(16).padStart(2,'0')).join('');const eligibilityId=crypto.randomUUID();data.set('customers/orders/'+eligibilityHash+'/'+eligibilityId+'.json',JSON.stringify({id:eligibilityId}));data.set('checkout/invoices/'+eligibilityId+'.json',JSON.stringify({verified_fixture:true}));
 const id=crypto.randomUUID();assert.equal((await call('/api/customer/support','POST',{id,subject:'Order issue',message:'The order view needs checking.'})).status,200);
 assert.equal((await call('/api/customer/support','POST',{id,subject:'duplicate',message:'duplicate'})).status,200);
 assert.equal((await (await call('/api/customer/support')).json()).tickets.length,1);
@@ -34,7 +37,7 @@ assert.equal((await (await call('/api/customer/account')).json()).onboarding.sta
 assert.equal((await call('/api/partner/profile','POST',applicationInput({name:'Alice',company:'Referral partner',country:'GB',iban:'not-stored'}))).status,200);
 d=await (await call('/api/partner/profile')).json();assert.equal(d.profile.company,'Referral partner');assert.equal(d.profile.iban,undefined);
 assert.equal((await (await call('/api/partner/profile','GET',null,'bob')).json()).profile,null);
-assert.equal((await (await call('/api/customer/billing')).json()).orders.length,0);
+data.delete('customers/orders/'+eligibilityHash+'/'+eligibilityId+'.json');data.delete('checkout/invoices/'+eligibilityId+'.json');assert.equal((await (await call('/api/customer/billing')).json()).orders.length,0);
 const orderId=crypto.randomUUID(),ownerHash=Array.from(new Uint8Array(await crypto.subtle.digest('SHA-256',new TextEncoder().encode('alice'))),b=>b.toString(16).padStart(2,'0')).join('');
 const product={name:'Test system',detail:'Test purchase'};
 data.set('customers/orders/'+ownerHash+'/'+orderId+'.json',JSON.stringify({id:orderId}));
@@ -47,6 +50,6 @@ const download=await call('/api/customer/invoices/'+orderId);
 assert.equal(download.status,200);
 assert.match(download.headers.get('content-disposition'),/^attachment;/);
 assert.match(await download.text(),/TEST-1/);
-assert.equal((await call('/api/customer/invoices/'+orderId,'GET',null,'bob')).status,404);
+const pdf=await call('/api/customer/invoices/'+orderId+'?format=pdf');assert.equal(pdf.headers.get('Content-Type'),'application/pdf');assert.ok(Buffer.from(await pdf.arrayBuffer()).subarray(0,5).toString()==='%PDF-');assert.equal((await call('/api/customer/invoices/'+orderId,'GET',null,'bob')).status,404);
 assert.equal((await call('/api/customer/invoices/'+orderId,'GET',null,null)).status,401);
 console.log('Passed: customer signup/profile ownership, onboarding persistence, billing isolation, support requests/replies, authorised admin replies, partner profile privacy and client syntax.');
