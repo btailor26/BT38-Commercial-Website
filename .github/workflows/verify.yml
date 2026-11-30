@@ -28,5 +28,7 @@ jobs:
         uses: actions/upload-artifact@v4
         with:
           name: approved-public-frontend-evidence
-          path: artifacts/public-frontend/
+          path: |
+            artifacts/public-frontend/
+            artifacts/account-alignment/
           if-no-files-found: warn

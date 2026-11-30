@@ -9,7 +9,7 @@
     "start": "node --env-file-if-exists=.env runtime/server.js",
     "test": "node scripts/test.mjs",
     "build:sites": "bash scripts/build.sh",
-    "test:ui": "node scripts/check-partner-ui.mjs",
+    "test:ui": "node scripts/check-partner-ui.mjs && node scripts/check-account-ui.mjs",
     "pretest": "node scripts/build-public-frontend.mjs",
     "prebuild": "node scripts/build-public-frontend.mjs"
   },
