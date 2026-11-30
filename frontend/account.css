@@ -3,3 +3,4 @@
 @media(min-width:901px){#administrator-workspace #admin-overview{grid-column:2;grid-row:4}#administrator-workspace #admin-body{grid-column:2;grid-row:5}#administrator-workspace #admin-sections .admin-sections{grid-row:3/7}}
 /* Keep account navigation singular on desktop and the shared mobile menu readable. */
 header .menu{color:#052438}@media(min-width:901px){.portal-shell .admin-mobile-nav{display:none}}@media(max-width:900px){.portal-shell .admin-mobile-nav{display:grid}}
+@media(max-width:760px){header nav{color:#052438}}
