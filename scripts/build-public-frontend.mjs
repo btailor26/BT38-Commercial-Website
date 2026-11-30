@@ -15,6 +15,7 @@ for(const id of ['services','price','about']){const section=walk(home,n=>attr(n,
 const cls=(n,c)=>(attr(n,'class')||'').split(' ').includes(c),plans=walk(home,n=>cls(n,'plan'));
 const productKeys=['audit','system','connected','bespoke'],catalogue={};
 for(let i=0;i<4;i++){const plan=plans[i],name=walk(plan,n=>n.tagName==='h3')[0],price=walk(plan,n=>cls(n,'plan-price'))[0];if(!name||!price)throw Error('Incomplete approved product catalogue');const amount=Math.round(Number(clean(price).replace(/[^0-9.]/g,''))*100);if(!Number.isSafeInteger(amount)||amount<1)throw Error('Invalid published price');catalogue[productKeys[i]]={key:productKeys[i],name:clean(name),amount,detail:walk(plan,n=>n.tagName==='li').map(clean).join('. '),self_hosted:i>0};}
+const accountPreview=await readFile('frontend/approved/account-areas.html','utf8'),auditSummary=accountPreview.match(/<th>Consultation<\/th><td>([^<]+)<\/td>/)?.[1];if(!auditSummary)throw Error('Missing approved compact audit summary');catalogue.audit.summary=auditSummary;
 const table=walk(home,n=>n.tagName==='table'&&cls(n,'comparison'))[0];const comparison=walk(table,n=>n.tagName==='tr').slice(1).map(n=>(n.childNodes||[]).filter(c=>['td','th'].includes(c.tagName)).map(clean));
 const knowledgeVersion=createHash('sha256').update(pages['/']).digest('hex');
 await mkdir('.generated',{recursive:true});await writeFile('.generated/public-frontend.json',JSON.stringify({pages,assets,knowledge,knowledgeVersion,catalogue,comparison}));
