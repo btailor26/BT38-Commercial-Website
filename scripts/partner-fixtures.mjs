@@ -7,7 +7,7 @@ export const applicationInput=extra=>({name:'Alice',company:'Example partner',ph
 // Actual issue/acceptance endpoints are exercised separately in check-agreements.mjs.
 export async function approveFixture(store,user,terms,model='lead_introduction'){
  const id=crypto.randomUUID(),document_hash=await hash('Synthetic local fixture '+id),commission_bps=terms.models?.[model]??(model==='full_sales'?1000:500),now=new Date().toISOString();
- const agreement={id,reference:'TEST-'+id,owner:user,model,status:'accepted',document_hash,document_version:'local-fixture',commission_bps,conditions:{...terms},acceptance:{accepted_by:user,document_hash,model,commission_bps,accepted_at:now}};
+ const agreement={id,reference:'TEST-'+id,owner:user,model,status:'accepted',document_hash,document_version:'local-fixture',document:{name:'Synthetic accepted fixture',mime:'text/plain',text:'SYNTHETIC ACCEPTED TEST DOCUMENT ONLY.'},commission_bps,conditions:{...terms},acceptance:{accepted_by:user,document_hash,model,commission_bps,accepted_at:now}};
  await store.put('referrals/agreements/'+await hash(user)+'/'+id+'.json',JSON.stringify(agreement));
  await store.put(await appKey(user),JSON.stringify({owner:user,email:user.includes(':')?'fixture@gmail.com':user+'@example.invalid',name:'Local approved fixture',status:'approved',approved_model:model,approved_models:[model],agreements_managed:true,agreement_ids:[id],terms_acceptance:null,history:[]}));
 }

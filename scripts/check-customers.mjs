@@ -19,7 +19,7 @@ assert.equal((await call('/api/customer/onboarding','POST',{brand_name:'Example 
 d=await (await call('/api/customer/account')).json();assert.equal(d.onboarding.brand_name,'Example Brand');assert.equal(d.onboarding.stage,'Requirements received');
 // Technical support is now an explicit verified-payment entitlement.
 assert.equal((await call('/api/customer/support','POST',{id:crypto.randomUUID(),subject:'Unpaid',message:'Must remain locked'})).status,403);
-const eligibilityHash=Array.from(new Uint8Array(await crypto.subtle.digest('SHA-256',new TextEncoder().encode('alice'))),b=>b.toString(16).padStart(2,'0')).join('');const eligibilityId=crypto.randomUUID();data.set('customers/orders/'+eligibilityHash+'/'+eligibilityId+'.json',JSON.stringify({id:eligibilityId}));data.set('checkout/invoices/'+eligibilityId+'.json',JSON.stringify({verified_fixture:true}));
+const eligibilityHash=Array.from(new Uint8Array(await crypto.subtle.digest('SHA-256',new TextEncoder().encode('alice'))),b=>b.toString(16).padStart(2,'0')).join('');const eligibilityId=crypto.randomUUID();data.set('customers/orders/'+eligibilityHash+'/'+eligibilityId+'.json',JSON.stringify({id:eligibilityId}));data.set('checkout/orders/'+eligibilityId+'.json',JSON.stringify({id:eligibilityId,owner:'alice',product:{name:'Paid synthetic support eligibility'},created_at:new Date().toISOString()}));data.set('checkout/invoices/'+eligibilityId+'.json',JSON.stringify({verified_fixture:true}));
 const id=crypto.randomUUID();assert.equal((await call('/api/customer/support','POST',{id,subject:'Order issue',message:'The order view needs checking.'})).status,200);
 assert.equal((await call('/api/customer/support','POST',{id,subject:'duplicate',message:'duplicate'})).status,200);
 assert.equal((await (await call('/api/customer/support')).json()).tickets.length,1);
@@ -37,7 +37,7 @@ assert.equal((await (await call('/api/customer/account')).json()).onboarding.sta
 assert.equal((await call('/api/partner/profile','POST',applicationInput({name:'Alice',company:'Referral partner',country:'GB',iban:'not-stored'}))).status,200);
 d=await (await call('/api/partner/profile')).json();assert.equal(d.profile.company,'Referral partner');assert.equal(d.profile.iban,undefined);
 assert.equal((await (await call('/api/partner/profile','GET',null,'bob')).json()).profile,null);
-data.delete('customers/orders/'+eligibilityHash+'/'+eligibilityId+'.json');data.delete('checkout/invoices/'+eligibilityId+'.json');assert.equal((await (await call('/api/customer/billing')).json()).orders.length,0);
+data.delete('customers/orders/'+eligibilityHash+'/'+eligibilityId+'.json');data.delete('checkout/invoices/'+eligibilityId+'.json');data.delete('checkout/orders/'+eligibilityId+'.json');assert.equal((await (await call('/api/customer/billing')).json()).orders.length,0);
 const orderId=crypto.randomUUID(),ownerHash=Array.from(new Uint8Array(await crypto.subtle.digest('SHA-256',new TextEncoder().encode('alice'))),b=>b.toString(16).padStart(2,'0')).join('');
 const product={name:'Test system',detail:'Test purchase'};
 data.set('customers/orders/'+ownerHash+'/'+orderId+'.json',JSON.stringify({id:orderId}));
