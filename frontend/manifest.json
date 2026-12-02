@@ -3,7 +3,7 @@
   "sources": [
     {
       "name": "BT38-chat-aligned-preview.html",
-      "sha256": "797b551bf373b73fd29dfd1e91d685d01373af3acd7b2f340e05f6f2bbe00c35",
+      "sha256": "05a8697a136e4724cc01b151d1b8d75db099bceb3044b43a1bba02255570ba9b",
       "library_file_id": "libfile_0a7f238863248191bf0bbe02b75a5b88"
     }
   ],
@@ -131,7 +131,7 @@
     "/contact": {
       "id": "contact",
       "file": "frontend/pages/contact.html",
-      "sha256": "d7d9e95998f060bb36c52337d44a1d87d7043a6307704de47d52eb219b90e670"
+      "sha256": "f962412454f69478b6d99a01f5a4ceaf304b099372fc143697fcfaffa7b00ddb"
     },
     "/login": {
       "id": "login",

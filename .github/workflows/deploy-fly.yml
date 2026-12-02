@@ -96,6 +96,7 @@ jobs:
         shell: bash
         env:
           FLY_API_TOKEN: ${{ secrets.FLY_API_TOKEN }}
+          BT38_SOURCE_COMMIT: ${{ github.sha }}
         run: |
           set -euo pipefail
           test -n "$FLY_API_TOKEN"
@@ -116,7 +117,7 @@ jobs:
             fi
           fi
           docker info >/dev/null
-          flyctl deploy --app bt38-commercial-website --config fly.toml --local-only --strategy rolling
+          flyctl deploy --app bt38-commercial-website --config fly.toml --local-only --strategy rolling --env BT38_SOURCE_COMMIT="$BT38_SOURCE_COMMIT"
       - name: Verify commercial website HTTP response
         shell: bash
         run: |
@@ -128,6 +129,7 @@ jobs:
                 curl --fail --silent --show-error --max-time 20 https://www.bt38inv.com/api/checkout/config | jq -e '.ready == true' >/dev/null
                 echo "COMMERCIAL_CHECKOUT_CONFIG_READY"
               fi
+              curl --fail --silent --show-error --max-time 20 https://www.bt38inv.com/healthz | jq -e ' .status == "ok" and .commit == "${{ github.sha }}"' >/dev/null
               echo "COMMERCIAL_HTTP_OK commit=${{ github.sha }}"
               exit 0
             fi

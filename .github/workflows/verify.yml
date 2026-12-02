@@ -31,4 +31,5 @@ jobs:
           path: |
             artifacts/public-frontend/
             artifacts/account-alignment/
+            artifacts/managed-resources/
           if-no-files-found: warn

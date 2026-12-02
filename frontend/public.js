@@ -7,3 +7,5 @@ const nav=()=>document.querySelectorAll('header nav a').forEach(a=>{const url=ne
 const callback=()=>{const d=document.getElementById('description');if(d&&!d.value)d.value='Please contact me to arrange a call. My time zone and preferred times are: ';};document.querySelectorAll('a[href$="#quote-form"]').forEach(a=>a.addEventListener('click',callback));if(params.get('intent')==='callback')callback();
 const launch=document.getElementById('btchat-launch');let loaded;
 launch?.addEventListener('click',async()=>{try{loaded??=import('/assets/chat.js');const chat=await loaded;chat.toggle();}catch{loaded=null;launch.textContent='Chat unavailable — use Contact';launch.onclick=()=>location.assign('/contact');}});
+
+const consultation=document.querySelector('[name=consultation_preference]'),telephone=document.querySelector('[name=phone]');if(consultation&&telephone)consultation.addEventListener('change',()=>{telephone.required=consultation.value==='telephone';});
