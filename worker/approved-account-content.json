@@ -1,0 +1,1075 @@
+{
+  "version": "approved-account-content-v1",
+  "items": [
+    {
+      "id": "customer-faq-001",
+      "section": "customer_faq",
+      "title": "Why does it take time to complete a project?",
+      "body": "Although we have experience developing these systems, every business operates differently. We need to understand your requirements, configure the workflows and thoroughly test the system to ensure it works around how your business operates.",
+      "order": 10,
+      "published": true,
+      "removed": false,
+      "platform": ""
+    },
+    {
+      "id": "customer-faq-002",
+      "section": "customer_faq",
+      "title": "How can you ensure the system works around our business?",
+      "body": "Our experts have personally carried out these operational processes from start to finish. We also welcome the opportunity to speak with members of your team to understand how your company operates and identify where improvements can be made.",
+      "order": 20,
+      "published": true,
+      "removed": false,
+      "platform": ""
+    },
+    {
+      "id": "customer-faq-003",
+      "section": "customer_faq",
+      "title": "What makes BT38 different from off-the-shelf systems?",
+      "body": "We work around how you operate, not how a system wants you to operate. We understand your existing processes and design a solution around your business requirements.",
+      "order": 30,
+      "published": true,
+      "removed": false,
+      "platform": ""
+    },
+    {
+      "id": "customer-faq-004",
+      "section": "customer_faq",
+      "title": "Will we receive a detailed breakdown of our requirements?",
+      "body": "Absolutely. You will receive a detailed breakdown of your requirements, presented with your company logo and branding, explaining how your proposed system and workflows will be designed.\n\nThis allows you to review the proposed solution before development begins.",
+      "order": 40,
+      "published": true,
+      "removed": false,
+      "platform": ""
+    },
+    {
+      "id": "customer-faq-005",
+      "section": "customer_faq",
+      "title": "Why do we need to pay upfront? Can we arrange flexible payments?",
+      "body": "Absolutely. We understand that every business has different financial requirements. We are happy to discuss flexible payment arrangements, subject to an agreed development scope and commercial terms.",
+      "order": 50,
+      "published": true,
+      "removed": false,
+      "platform": ""
+    },
+    {
+      "id": "customer-faq-006",
+      "section": "customer_faq",
+      "title": "What if something does not work as agreed?",
+      "body": "We provide three months of included support following handover to ensure the system works as agreed within your business.\n\nConfirmed issues within the agreed scope will be reviewed and addressed. Additional requirements are discussed separately.",
+      "order": 60,
+      "published": true,
+      "removed": false,
+      "platform": ""
+    },
+    {
+      "id": "customer-faq-007",
+      "section": "customer_faq",
+      "title": "Why do you provide three months of support?",
+      "body": "Completing development is only part of the journey. Your team needs time to become familiar with the system and use it in real business situations.\n\nThe three-month support period supports this transition and allows us to address issues within the agreed scope.",
+      "order": 70,
+      "published": true,
+      "removed": false,
+      "platform": ""
+    },
+    {
+      "id": "customer-faq-008",
+      "section": "customer_faq",
+      "title": "What does self-hosting mean?",
+      "body": "Your system operates within your own hosting environment, with your own database and agreed ownership arrangements. Hosting responsibilities and associated third-party costs are agreed before implementation.",
+      "order": 80,
+      "published": true,
+      "removed": false,
+      "platform": ""
+    },
+    {
+      "id": "customer-faq-009",
+      "section": "customer_faq",
+      "title": "Can you provide ongoing support if we do not want to self-host?",
+      "body": "Absolutely. We can provide ongoing hosting, maintenance, system management and technical support throughout the year, tailored around your business requirements.",
+      "order": 90,
+      "published": true,
+      "removed": false,
+      "platform": ""
+    },
+    {
+      "id": "customer-faq-010",
+      "section": "customer_faq",
+      "title": "Can we arrange a monthly package instead of purchasing the system outright?",
+      "body": "Yes. We can create a bespoke monthly package around your requirements and budget.\n\nThere would still be an initial development charge, followed by an agreed monthly management fee. Development, hosting, ownership, support and ongoing commitments will be agreed before work begins.",
+      "order": 100,
+      "published": true,
+      "removed": false,
+      "platform": ""
+    },
+    {
+      "id": "customer-faq-011",
+      "section": "customer_faq",
+      "title": "Do you handle AI automation?",
+      "body": "Yes. We can integrate AI automation into your existing systems where required. We first understand your existing processes and establish where automation can provide a practical benefit.",
+      "order": 110,
+      "published": true,
+      "removed": false,
+      "platform": ""
+    },
+    {
+      "id": "customer-faq-012",
+      "section": "customer_faq",
+      "title": "Can we keep our existing systems?",
+      "body": "Yes. Where appropriate, we can integrate your existing systems rather than unnecessarily replacing them.",
+      "order": 120,
+      "published": true,
+      "removed": false,
+      "platform": ""
+    },
+    {
+      "id": "customer-faq-013",
+      "section": "customer_faq",
+      "title": "Will I need to change how my business operates?",
+      "body": "We build around your operations and discuss any proposed improvements with you first.",
+      "order": 130,
+      "published": true,
+      "removed": false,
+      "platform": ""
+    },
+    {
+      "id": "customer-faq-014",
+      "section": "customer_faq",
+      "title": "Can my team be involved?",
+      "body": "Yes. We welcome input from the people using the system daily.",
+      "order": 140,
+      "published": true,
+      "removed": false,
+      "platform": ""
+    },
+    {
+      "id": "customer-faq-015",
+      "section": "customer_faq",
+      "title": "Will training and documentation be provided?",
+      "body": "Yes, in accordance with the agreed package and project scope.",
+      "order": 150,
+      "published": true,
+      "removed": false,
+      "platform": ""
+    },
+    {
+      "id": "customer-faq-016",
+      "section": "customer_faq",
+      "title": "Can I expand later?",
+      "body": "Yes. Additional features and integrations can be scoped as your business grows.",
+      "order": 160,
+      "published": true,
+      "removed": false,
+      "platform": ""
+    },
+    {
+      "id": "customer-faq-017",
+      "section": "customer_faq",
+      "title": "What happens after go-live?",
+      "body": "We provide agreed support and can discuss ongoing management and development.",
+      "order": 170,
+      "published": true,
+      "removed": false,
+      "platform": ""
+    },
+    {
+      "id": "partner-faq-001",
+      "section": "partner_faq",
+      "title": "When will I get paid?",
+      "body": "Commission becomes payable once the project is completed and the applicable customer payment, acceptance and commission approval conditions have been satisfied.",
+      "order": 10,
+      "published": true,
+      "removed": false,
+      "platform": ""
+    },
+    {
+      "id": "partner-faq-002",
+      "section": "partner_faq",
+      "title": "Why can't I get paid as soon as the customer pays?",
+      "body": "The customer may change their mind, cancel the project or request a refund. Commission is therefore payable once the agreed project and payment conditions have been satisfied.",
+      "order": 20,
+      "published": true,
+      "removed": false,
+      "platform": ""
+    },
+    {
+      "id": "partner-faq-003",
+      "section": "partner_faq",
+      "title": "How do I know whether a customer has entered the system?",
+      "body": "When a customer follows your unique affiliate link and successfully submits a qualifying enquiry, the attributed opportunity becomes visible within your dashboard.",
+      "order": 30,
+      "published": true,
+      "removed": false,
+      "platform": ""
+    },
+    {
+      "id": "partner-faq-004",
+      "section": "partner_faq",
+      "title": "The tools I use cost me money. What should I do?",
+      "body": "We understand that marketing tools and resources can cost money. Start with a manageable level of activity and do not commit all your resources upfront.\n\nYou do not need to pay for advertising to generate every view or enquiry.\n\nExpenses remain your responsibility unless separately agreed.",
+      "order": 40,
+      "published": true,
+      "removed": false,
+      "platform": ""
+    },
+    {
+      "id": "partner-faq-005",
+      "section": "partner_faq",
+      "title": "How will I know when my commission is due?",
+      "body": "Your dashboard displays the relevant project progress and commission status, including confirmed payment information when available.",
+      "order": 50,
+      "published": true,
+      "removed": false,
+      "platform": ""
+    },
+    {
+      "id": "partner-faq-006",
+      "section": "partner_faq",
+      "title": "How will I receive my commission?",
+      "body": "Follow the existing approved commission payment workflow. A secure payment link will be issued where applicable once commission has been approved.",
+      "order": 60,
+      "published": true,
+      "removed": false,
+      "platform": ""
+    },
+    {
+      "id": "partner-faq-007",
+      "section": "partner_faq",
+      "title": "What happens if another partner introduces the same customer?",
+      "body": "The first valid qualifying introduction retains attribution for the same opportunity, subject to the applicable agreement and duplicate validation rules.",
+      "order": 70,
+      "published": true,
+      "removed": false,
+      "platform": ""
+    },
+    {
+      "id": "partner-faq-008",
+      "section": "partner_faq",
+      "title": "What happens if the customer cancels?",
+      "body": "Commission eligibility is determined by the applicable agreement and confirmed project and payment status.",
+      "order": 80,
+      "published": true,
+      "removed": false,
+      "platform": ""
+    },
+    {
+      "id": "partner-faq-009",
+      "section": "partner_faq",
+      "title": "Can I work across multiple partnership models?",
+      "body": "Yes, subject to administrator approval and acceptance of the relevant agreements.",
+      "order": 90,
+      "published": true,
+      "removed": false,
+      "platform": ""
+    },
+    {
+      "id": "partner-faq-010",
+      "section": "partner_faq",
+      "title": "Can I offer discounts or flexible payment arrangements?",
+      "body": "You can discuss customer requirements, but commercial arrangements must be authorised by BT38.",
+      "order": 100,
+      "published": true,
+      "removed": false,
+      "platform": ""
+    },
+    {
+      "id": "partner-faq-011",
+      "section": "partner_faq",
+      "title": "How should I approach a customer?",
+      "body": "Listen before recommending anything. Understand how the company operates, what systems it uses, what works well and where improvements could be made.\n\nWe work around how businesses operate, not how a system wants them to operate.",
+      "order": 110,
+      "published": true,
+      "removed": false,
+      "platform": ""
+    },
+    {
+      "id": "partner-faq-012",
+      "section": "partner_faq",
+      "title": "What if a customer does not respond?",
+      "body": "For assigned sales work, record three reasonable contact attempts over one month; unsuccessful opportunities are closed and removed from the active dashboard. Respect opt-outs immediately.",
+      "order": 120,
+      "published": true,
+      "removed": false,
+      "platform": ""
+    },
+    {
+      "id": "partner-faq-013",
+      "section": "partner_faq",
+      "title": "Can I contact a customer through portal messages?",
+      "body": "Only where the administrator explicitly authorises customer-facing messaging for the assigned active sales partner.",
+      "order": 130,
+      "published": true,
+      "removed": false,
+      "platform": ""
+    },
+    {
+      "id": "partner-faq-014",
+      "section": "partner_faq",
+      "title": "Can I change the commission rate on an existing lead?",
+      "body": "No. The original agreement and rate snapshot remain attached to the lead.",
+      "order": 140,
+      "published": true,
+      "removed": false,
+      "platform": ""
+    },
+    {
+      "id": "partner-faq-015",
+      "section": "partner_faq",
+      "title": "Does approval alone activate my access?",
+      "body": "No. Accept the issued agreement through your authenticated account.",
+      "order": 150,
+      "published": true,
+      "removed": false,
+      "platform": ""
+    },
+    {
+      "id": "partner-faq-016",
+      "section": "partner_faq",
+      "title": "Can I see another partner’s leads?",
+      "body": "No. Access is restricted to your authorised records.",
+      "order": 160,
+      "published": true,
+      "removed": false,
+      "platform": ""
+    },
+    {
+      "id": "partner-faq-017",
+      "section": "partner_faq",
+      "title": "Where can I get help?",
+      "body": "Use the private BT38 Messages area and the training materials assigned to your account.",
+      "order": 170,
+      "published": true,
+      "removed": false,
+      "platform": ""
+    },
+    {
+      "id": "partner-faq-018",
+      "section": "partner_faq",
+      "title": "Can I use my own social accounts?",
+      "body": "Register your handles in your profile and use administrator-approved materials for assigned platforms. Do not make unauthorised claims.",
+      "order": 180,
+      "published": true,
+      "removed": false,
+      "platform": ""
+    },
+    {
+      "id": "partner-faq-019",
+      "section": "partner_faq",
+      "title": "Do you handle AI automation?",
+      "body": "Yes, we do. We can integrate AI automation into your existing systems where required. We first understand your processes and identify where AI could provide a practical benefit, subject to compatibility and agreed scope.",
+      "order": 190,
+      "published": true,
+      "removed": false,
+      "platform": ""
+    },
+    {
+      "id": "partner-faq-020",
+      "section": "partner_faq",
+      "title": "What makes BT38 different from off-the-shelf systems?",
+      "body": "We work around how you operate, not how a system wants you to operate. We listen to your requirements, understand your existing processes and develop a solution around your business.",
+      "order": 200,
+      "published": true,
+      "removed": false,
+      "platform": ""
+    },
+    {
+      "id": "partner-faq-021",
+      "section": "partner_faq",
+      "title": "How should I handle confidential customer information?",
+      "body": "Keep customer information confidential and use it only for the authorised opportunity. Do not disclose it to other partners. Follow the applicable accepted agreement and the permissions shown in your workspace.",
+      "order": 210,
+      "published": true,
+      "removed": false,
+      "platform": ""
+    },
+    {
+      "id": "cold-calling-001",
+      "section": "cold_calling",
+      "title": "Before calling",
+      "body": "Check the business, relevant contact, lawful contact basis and applicable marketing restrictions. Respect opt-outs. Identify one plausible operational challenge; do not assume it exists.",
+      "order": 10,
+      "published": true,
+      "removed": false,
+      "platform": ""
+    },
+    {
+      "id": "cold-calling-002",
+      "section": "cold_calling",
+      "title": "Opening",
+      "body": "Hello, my name is [Name], calling on behalf of BT38 Technology & Automation.\n\nUnlike most off-the-shelf systems, we work around how your business operates, rather than expecting your business to work the way a system wants you to.\n\nWe help businesses connect their existing systems, automate processes and reduce unnecessary manual work.\n\nI'd be interested to understand a little about how your business currently operates and whether there are any areas you would like to improve.",
+      "order": 20,
+      "published": true,
+      "removed": false,
+      "platform": ""
+    },
+    {
+      "id": "cold-calling-003",
+      "section": "cold_calling",
+      "title": "Discover current workflows",
+      "body": "Before recommending a solution, ask the customer to describe a typical working day. Listen, identify repeated tasks and confirm your understanding.\n\n- Which marketplaces are you currently selling through?\n- Are you selling through Amazon, eBay, Shopify or other marketplaces?\n- Are you using Amazon FBA, fulfilling orders yourself or using both?\n- How are you currently printing your shipping labels?\n- Are you switching between different screens to print labels?\n- Are you using different carrier systems?\n- Would it make your operations easier if you could print all your labels from one screen?\n- Are you using more than one workflow to manage your orders, stock and dispatch?\n- Would it make your operations easier if you could execute these tasks from one screen?\n- Which tasks are still carried out manually?\n- Are your existing systems connected?\n- Are there areas where AI automation could help?\n- How many people are involved in your daily operations?\n- What challenges are you experiencing as your business grows?\n- If you could change one thing about your current workflow, what would it be?\n\nThese are conversation prompts, not a questionnaire that must be read mechanically. Listen, understand and adapt to the customer’s answers.",
+      "order": 30,
+      "published": true,
+      "removed": false,
+      "platform": ""
+    },
+    {
+      "id": "cold-calling-004",
+      "section": "cold_calling",
+      "title": "Marketplaces and fulfilment",
+      "body": "Which marketplaces do you sell through? Do you use Amazon FBA, FBM, MCF or other fulfilment methods? How do orders reach your team?",
+      "order": 40,
+      "published": true,
+      "removed": false,
+      "platform": ""
+    },
+    {
+      "id": "cold-calling-005",
+      "section": "cold_calling",
+      "title": "Printing and dispatch",
+      "body": "How do you currently print shipping labels? Do you switch between carrier portals or marketplace screens? Would one screen for printing labels across supported carriers make your work easier?",
+      "order": 50,
+      "published": true,
+      "removed": false,
+      "platform": ""
+    },
+    {
+      "id": "cold-calling-006",
+      "section": "cold_calling",
+      "title": "Multiple workflows",
+      "body": "Are you using more than one workflow for stock, orders, dispatch or reporting? Which tasks require switching screens or entering the same information twice? Would a single workspace help?",
+      "order": 60,
+      "published": true,
+      "removed": false,
+      "platform": ""
+    },
+    {
+      "id": "cold-calling-007",
+      "section": "cold_calling",
+      "title": "Team size and flexibility",
+      "body": "How many people are involved? Whether you are a one-person business or a hundred-person team, we can design around how you operate.",
+      "order": 70,
+      "published": true,
+      "removed": false,
+      "platform": ""
+    },
+    {
+      "id": "cold-calling-008",
+      "section": "cold_calling",
+      "title": "Confirm requirements",
+      "body": "Summarise what you heard, ask whether anything is missing and explain that the proposed workflow breakdown will be prepared for review.",
+      "order": 80,
+      "published": true,
+      "removed": false,
+      "platform": ""
+    },
+    {
+      "id": "cold-calling-009",
+      "section": "cold_calling",
+      "title": "Find the right person",
+      "body": "Who normally looks after your business systems, order processing or operational improvements? Would it be appropriate to speak with them?",
+      "order": 90,
+      "published": true,
+      "removed": false,
+      "platform": ""
+    },
+    {
+      "id": "cold-calling-010",
+      "section": "cold_calling",
+      "title": "Discovery",
+      "body": "Could you walk me through how your company operates? What systems do you use, what works well and where do you experience difficulties? Listen carefully, ask relevant follow-up questions and repeat back the requirements before recommending anything. Adapt the conversation to their business rather than reading every question mechanically.",
+      "order": 100,
+      "published": true,
+      "removed": false,
+      "platform": ""
+    },
+    {
+      "id": "cold-calling-011",
+      "section": "cold_calling",
+      "title": "Establish value",
+      "body": "If there is a challenge: So if I understand correctly, [repeat their issue]. Rather than asking you to replace everything, BT38 can review what you already use and identify what can be retained, connected or improved. Our experts have hands-on operational experience.",
+      "order": 110,
+      "published": true,
+      "removed": false,
+      "platform": ""
+    },
+    {
+      "id": "cold-calling-012",
+      "section": "cold_calling",
+      "title": "Offer a next step",
+      "body": "Would you be open to discussing that with our team? The £99 Business Systems Audit includes a 60-minute consultation, written recommendations within three working days of the consultation and one month of clarification support. Development is separate.",
+      "order": 120,
+      "published": true,
+      "removed": false,
+      "platform": ""
+    },
+    {
+      "id": "cold-calling-013",
+      "section": "cold_calling",
+      "title": "If not interested",
+      "body": "That is absolutely fine. Would you be happy for us to contact you again in the future to see whether your circumstances or requirements have changed? Record their permission and any agreed follow-up date. If they decline or opt out, respect their decision.",
+      "order": 130,
+      "published": true,
+      "removed": false,
+      "platform": ""
+    },
+    {
+      "id": "cold-calling-014",
+      "section": "cold_calling",
+      "title": "Present the proposed workflow",
+      "body": "Explain that the customer will receive a detailed breakdown of their requirements with their company logo and full details of how the proposed workflows will be designed around their business.",
+      "order": 140,
+      "published": true,
+      "removed": false,
+      "platform": ""
+    },
+    {
+      "id": "warm-leads-001",
+      "section": "warm_leads",
+      "title": "Review the enquiry",
+      "body": "Read the assigned enquiry, requirements and authorised history before calling. Only contact leads assigned under an accepted sales agreement.",
+      "order": 10,
+      "published": true,
+      "removed": false,
+      "platform": ""
+    },
+    {
+      "id": "warm-leads-002",
+      "section": "warm_leads",
+      "title": "Opening",
+      "body": "Thank you very much for your enquiry. I'm getting back to you on behalf of BT38 regarding your business requirements.\n\nI'd like to understand a little more about how your business currently operates and what you would like to achieve.",
+      "order": 20,
+      "published": true,
+      "removed": false,
+      "platform": ""
+    },
+    {
+      "id": "warm-leads-003",
+      "section": "warm_leads",
+      "title": "Discover current workflows",
+      "body": "Before recommending a solution, ask the customer to describe a typical working day. Listen, identify repeated tasks and confirm your understanding.",
+      "order": 30,
+      "published": true,
+      "removed": false,
+      "platform": ""
+    },
+    {
+      "id": "warm-leads-004",
+      "section": "warm_leads",
+      "title": "Marketplaces and fulfilment",
+      "body": "Which marketplaces do you sell through? Do you use Amazon FBA, FBM, MCF or other fulfilment methods? How do orders reach your team?",
+      "order": 40,
+      "published": true,
+      "removed": false,
+      "platform": ""
+    },
+    {
+      "id": "warm-leads-005",
+      "section": "warm_leads",
+      "title": "Printing and dispatch",
+      "body": "How do you currently print shipping labels? Do you switch between carrier portals or marketplace screens? Would one screen for printing labels across supported carriers make your work easier?",
+      "order": 50,
+      "published": true,
+      "removed": false,
+      "platform": ""
+    },
+    {
+      "id": "warm-leads-006",
+      "section": "warm_leads",
+      "title": "Multiple workflows",
+      "body": "Are you using more than one workflow for stock, orders, dispatch or reporting? Which tasks require switching screens or entering the same information twice? Would a single workspace help?",
+      "order": 60,
+      "published": true,
+      "removed": false,
+      "platform": ""
+    },
+    {
+      "id": "warm-leads-007",
+      "section": "warm_leads",
+      "title": "Team size and flexibility",
+      "body": "How many people are involved? Whether you are a one-person business or a hundred-person team, we can design around how you operate.",
+      "order": 70,
+      "published": true,
+      "removed": false,
+      "platform": ""
+    },
+    {
+      "id": "warm-leads-008",
+      "section": "warm_leads",
+      "title": "Confirm requirements",
+      "body": "Summarise what you heard, ask whether anything is missing and explain that the proposed workflow breakdown will be prepared for review.",
+      "order": 80,
+      "published": true,
+      "removed": false,
+      "platform": ""
+    },
+    {
+      "id": "warm-leads-009",
+      "section": "warm_leads",
+      "title": "Confirm requirements",
+      "body": "You mentioned [requirement]. Could you walk me through the process from the moment an order or enquiry arrives until it is completed? Which systems and team members are involved?",
+      "order": 90,
+      "published": true,
+      "removed": false,
+      "platform": ""
+    },
+    {
+      "id": "warm-leads-010",
+      "section": "warm_leads",
+      "title": "Understand the impact",
+      "body": "What is working well today? What would you like to improve? How often does the problem occur, and what impact does it have on your team or customers?",
+      "order": 100,
+      "published": true,
+      "removed": false,
+      "platform": ""
+    },
+    {
+      "id": "warm-leads-011",
+      "section": "warm_leads",
+      "title": "Scope and decision",
+      "body": "Which integrations, locations, users and workflows are essential? Who should be involved in reviewing the solution? Is there a target date or budget range?",
+      "order": 110,
+      "published": true,
+      "removed": false,
+      "platform": ""
+    },
+    {
+      "id": "warm-leads-012",
+      "section": "warm_leads",
+      "title": "Explain the approach",
+      "body": "We want to understand your operation before proposing changes. We can involve your team, agree the scope, configure and test workflows, and provide agreed training and support.",
+      "order": 120,
+      "published": true,
+      "removed": false,
+      "platform": ""
+    },
+    {
+      "id": "warm-leads-013",
+      "section": "warm_leads",
+      "title": "Next step",
+      "body": "I will record your requirements and request a suitable BT38-authorised proposal or consultation. Would [agreed time] suit for a follow-up?",
+      "order": 130,
+      "published": true,
+      "removed": false,
+      "platform": ""
+    },
+    {
+      "id": "warm-leads-014",
+      "section": "warm_leads",
+      "title": "Follow-up",
+      "body": "Record outcome, next action and callback in the dashboard. Present only approved quotations; customer acceptance and payment use the existing portal. For assigned sales leads follow the three-attempt, one-month rule.",
+      "order": 140,
+      "published": true,
+      "removed": false,
+      "platform": ""
+    },
+    {
+      "id": "warm-leads-015",
+      "section": "warm_leads",
+      "title": "Present the proposed workflow",
+      "body": "Explain that the customer will receive a detailed breakdown of their requirements with their company logo and full details of how the proposed workflows will be designed around their business.",
+      "order": 150,
+      "published": true,
+      "removed": false,
+      "platform": ""
+    },
+    {
+      "id": "objections-001",
+      "section": "objections",
+      "title": "We already have software",
+      "body": "That is useful. We can review what works and where connections or improvements may help. Replacement is not automatically necessary.",
+      "order": 10,
+      "published": true,
+      "removed": false,
+      "platform": ""
+    },
+    {
+      "id": "objections-002",
+      "section": "objections",
+      "title": "It is too expensive",
+      "body": "Which part of the scope or budget concerns you? We can request a suitable authorised option rather than remove essential requirements without discussion.",
+      "order": 20,
+      "published": true,
+      "removed": false,
+      "platform": ""
+    },
+    {
+      "id": "objections-003",
+      "section": "objections",
+      "title": "Why pay upfront?",
+      "body": "Flexible milestone arrangements can be discussed with BT38 before development. I cannot independently agree payment terms.",
+      "order": 30,
+      "published": true,
+      "removed": false,
+      "platform": ""
+    },
+    {
+      "id": "objections-004",
+      "section": "objections",
+      "title": "Can we pay monthly?",
+      "body": "A bespoke managed package may be available with an initial development charge and agreed monthly fee. BT38 must approve the arrangement.",
+      "order": 40,
+      "published": true,
+      "removed": false,
+      "platform": ""
+    },
+    {
+      "id": "objections-005",
+      "section": "objections",
+      "title": "Why does it take so long?",
+      "body": "Existing technology still needs configuring and testing against your actual workflows. Delivery depends on agreed scope and readiness.",
+      "order": 50,
+      "published": true,
+      "removed": false,
+      "platform": ""
+    },
+    {
+      "id": "objections-006",
+      "section": "objections",
+      "title": "Can you guarantee it works?",
+      "body": "We agree requirements and test with your team before handover. We cannot promise an unconditional outcome before scope and acceptance criteria are agreed.",
+      "order": 60,
+      "published": true,
+      "removed": false,
+      "platform": ""
+    },
+    {
+      "id": "objections-007",
+      "section": "objections",
+      "title": "What if it fails after launch?",
+      "body": "The system packages include three months of support after handover for agreed scope. Further requirements and ongoing management can be agreed separately.",
+      "order": 70,
+      "published": true,
+      "removed": false,
+      "platform": ""
+    },
+    {
+      "id": "objections-008",
+      "section": "objections",
+      "title": "We do not want to self-host",
+      "body": "Managed hosting and ongoing support can be scoped and quoted. Self-hosting otherwise places hosting responsibilities with your business.",
+      "order": 80,
+      "published": true,
+      "removed": false,
+      "platform": ""
+    },
+    {
+      "id": "objections-009",
+      "section": "objections",
+      "title": "Will we own the source code?",
+      "body": "Full source code handover is included in Complete Bespoke, not Essential or Connected. Confirm exact ownership terms in the approved quote.",
+      "order": 90,
+      "published": true,
+      "removed": false,
+      "platform": ""
+    },
+    {
+      "id": "objections-010",
+      "section": "objections",
+      "title": "Do you charge monthly licences?",
+      "body": "Advertised system packages have no compulsory BT38 platform licence fee. Hosting, third-party services and optional management may cost extra.",
+      "order": 100,
+      "published": true,
+      "removed": false,
+      "platform": ""
+    },
+    {
+      "id": "objections-011",
+      "section": "objections",
+      "title": "Can you integrate our existing platforms?",
+      "body": "We review compatibility, permissions and scope first. Do not promise an integration before technical confirmation.",
+      "order": 110,
+      "published": true,
+      "removed": false,
+      "platform": ""
+    },
+    {
+      "id": "objections-012",
+      "section": "objections",
+      "title": "Can you support B2B and B2C?",
+      "body": "Connected and Complete Bespoke include B2B and B2C capabilities within agreed scope.",
+      "order": 120,
+      "published": true,
+      "removed": false,
+      "platform": ""
+    },
+    {
+      "id": "objections-013",
+      "section": "objections",
+      "title": "Can you handle Amazon MCF and shipping?",
+      "body": "The published system packages include Amazon MCF and carrier integrations; advanced centralised shipping and Seller Fulfilled Prime are in higher packages, subject to scope.",
+      "order": 130,
+      "published": true,
+      "removed": false,
+      "platform": ""
+    },
+    {
+      "id": "objections-014",
+      "section": "objections",
+      "title": "Why pay £99 for an audit?",
+      "body": "It includes a 60-minute consultation, written recommendations within three working days and one month of clarification. Implementation is separate.",
+      "order": 140,
+      "published": true,
+      "removed": false,
+      "platform": ""
+    },
+    {
+      "id": "objections-015",
+      "section": "objections",
+      "title": "Can you send a quote today?",
+      "body": "I can capture your requirements and request an authorised quotation. Only BT38 approves price, scope and delivery.",
+      "order": 150,
+      "published": true,
+      "removed": false,
+      "platform": ""
+    },
+    {
+      "id": "objections-016",
+      "section": "objections",
+      "title": "Can you match a competitor’s price?",
+      "body": "We can compare the scope and request a review. I cannot authorise discounts.",
+      "order": 160,
+      "published": true,
+      "removed": false,
+      "platform": ""
+    },
+    {
+      "id": "objections-017",
+      "section": "objections",
+      "title": "We need to speak to our team",
+      "body": "Of course. Who should be involved? We welcome input from daily users and can agree a suitable next step.",
+      "order": 170,
+      "published": true,
+      "removed": false,
+      "platform": ""
+    },
+    {
+      "id": "objections-018",
+      "section": "objections",
+      "title": "We are too busy to change systems",
+      "body": "We can first identify the areas causing the most work and discuss a practical implementation approach. No disruption-free guarantee should be made.",
+      "order": 180,
+      "published": true,
+      "removed": false,
+      "platform": ""
+    },
+    {
+      "id": "objections-019",
+      "section": "objections",
+      "title": "How secure is our data?",
+      "body": "We can discuss hosting, access permissions and security requirements during scoping. Do not promise certifications or guarantees not confirmed by BT38.",
+      "order": 190,
+      "published": true,
+      "removed": false,
+      "platform": ""
+    },
+    {
+      "id": "objections-020",
+      "section": "objections",
+      "title": "Send me information",
+      "body": "Certainly. Which area is most relevant? I can direct you to the appropriate published information and agree a follow-up if you wish.",
+      "order": 200,
+      "published": true,
+      "removed": false,
+      "platform": ""
+    },
+    {
+      "id": "objections-021",
+      "section": "objections",
+      "title": "Not interested",
+      "body": "That is absolutely fine. Would you be happy for us to contact you again in the future to see whether your circumstances or requirements have changed? Record their permission and any agreed follow-up date. If they decline or opt out, respect their decision.",
+      "order": 210,
+      "published": true,
+      "removed": false,
+      "platform": ""
+    },
+    {
+      "id": "objections-022",
+      "section": "objections",
+      "title": "Do you handle AI automation?",
+      "body": "Yes, we do. We can integrate AI automation into your existing systems where required. We first understand your processes and identify where AI could provide a practical benefit, subject to compatibility and agreed scope.",
+      "order": 220,
+      "published": true,
+      "removed": false,
+      "platform": ""
+    },
+    {
+      "id": "objections-023",
+      "section": "objections",
+      "title": "What makes BT38 different from off-the-shelf systems?",
+      "body": "We work around how you operate, not how a system wants you to operate. We listen to your requirements, understand your existing processes and develop a solution around your business.",
+      "order": 230,
+      "published": true,
+      "removed": false,
+      "platform": ""
+    },
+    {
+      "id": "objections-024",
+      "section": "objections",
+      "title": "We already have somebody working on this",
+      "body": "That is absolutely fine. Have you already started the project or are you planning to start? Is there anything else we can help you with, such as social media marketing, SEO, AI automation or existing system integrations? We would be more than happy to explore other areas where we could support you.",
+      "order": 240,
+      "published": true,
+      "removed": false,
+      "platform": ""
+    },
+    {
+      "id": "full-sales-001",
+      "section": "full_sales",
+      "title": "Qualification",
+      "body": "Confirm business need, stakeholders, budget expectations and decision process. Record requirements and next action.",
+      "order": 10,
+      "published": true,
+      "removed": false,
+      "platform": ""
+    },
+    {
+      "id": "full-sales-002",
+      "section": "full_sales",
+      "title": "Scope and demonstration",
+      "body": "Request a suitable consultation or demonstration. Confirm what can be retained, integrated or improved. Do not promise unverified features.",
+      "order": 20,
+      "published": true,
+      "removed": false,
+      "platform": ""
+    },
+    {
+      "id": "full-sales-003",
+      "section": "full_sales",
+      "title": "Authorised quotation",
+      "body": "Request the appropriate published offer or bespoke scope. BT38 creates and approves the exact quotation version, price, tax, exclusions, hosting and payment terms.",
+      "order": 30,
+      "published": true,
+      "removed": false,
+      "platform": ""
+    },
+    {
+      "id": "full-sales-004",
+      "section": "full_sales",
+      "title": "Present and negotiate",
+      "body": "Explain the approved scope and ask which concerns remain. Request administrator approval for any revision; never alter a quote yourself.",
+      "order": 40,
+      "published": true,
+      "removed": false,
+      "platform": ""
+    },
+    {
+      "id": "full-sales-005",
+      "section": "full_sales",
+      "title": "Customer decision",
+      "body": "Ask whether the approved proposal addresses their requirements. Customer accepts, declines or requests revisions in the portal; self-hosted acceptance requires hosting acknowledgement.",
+      "order": 50,
+      "published": true,
+      "removed": false,
+      "platform": ""
+    },
+    {
+      "id": "full-sales-006",
+      "section": "full_sales",
+      "title": "Payment and handover",
+      "body": "Direct the customer to the authorised checkout. Record reported payment information only; BT38 verifies receipts. Track delivery and commission without promising early payment.",
+      "order": 60,
+      "published": true,
+      "removed": false,
+      "platform": ""
+    },
+    {
+      "id": "social-training-001",
+      "section": "social_training",
+      "title": "Start with organic content",
+      "body": "You do not need to pay for every view. The right content, structure and audience can generate organic reach and genuine enquiries. Start with manageable resources; no views or enquiries are guaranteed.",
+      "order": 10,
+      "published": true,
+      "removed": false,
+      "platform": ""
+    },
+    {
+      "id": "social-training-002",
+      "section": "social_training",
+      "title": "Understand your audience",
+      "body": "Review Products first. Speak to business owners about real operational problems: multiple screens, label printing, FBA, marketplaces, manual work and disconnected systems. BT38 works around how businesses operate, not how software wants them to operate.",
+      "order": 20,
+      "published": true,
+      "removed": false,
+      "platform": ""
+    },
+    {
+      "id": "social-training-003",
+      "section": "social_training",
+      "title": "Set up your profile",
+      "body": "Use a professional description and your unique affiliate link. Register your website and social accounts and keep them updated in My profile.",
+      "order": 30,
+      "published": true,
+      "removed": false,
+      "platform": ""
+    },
+    {
+      "id": "social-training-004",
+      "section": "social_training",
+      "title": "Build a story, not an advertisement",
+      "body": "HOOK: stop the scroll. CURIOSITY: introduce a recognisable problem. EXPLANATION: show the workflow visually. PAYOFF: demonstrate the benefit. ACTION: invite viewers to follow your profile link.",
+      "order": 40,
+      "published": true,
+      "removed": false,
+      "platform": ""
+    },
+    {
+      "id": "social-training-005",
+      "section": "social_training",
+      "title": "Produce professional content",
+      "body": "Use sharp visuals, clear natural narration, readable captions and purposeful pacing. Aim for 1080p or better. Use appropriate dimensions, accurate branding and licensed assets. Never promise unapproved outcomes.",
+      "order": 50,
+      "published": true,
+      "removed": false,
+      "platform": ""
+    },
+    {
+      "id": "social-training-006",
+      "section": "social_training",
+      "title": "Use AI tools and prompts",
+      "body": "New prompts will be made available regularly.\n\nUse them in ChatGPT, Claude, Gemini or your preferred AI video tool.\n\nIf you are already subscribed to a tool you are comfortable using, copy and paste the supplied prompt into that tool where supported.\n\nYou do not need to purchase additional subscriptions.\n\nThe prompts are optional starting points. Adapt the script, visuals and format or create your own original content.\n\nCheck accuracy before publishing.",
+      "order": 60,
+      "published": true,
+      "removed": false,
+      "platform": ""
+    },
+    {
+      "id": "social-training-007",
+      "section": "social_training",
+      "title": "Adapt to each platform",
+      "body": "LinkedIn: professional insights and examples. Instagram and TikTok: vertical short videos. YouTube: Shorts or longer demonstrations. Facebook: useful posts and videos. X: concise insights and threads.",
+      "order": 70,
+      "published": true,
+      "removed": false,
+      "platform": ""
+    },
+    {
+      "id": "social-training-008",
+      "section": "social_training",
+      "title": "Turn interest into enquiries",
+      "body": "Your unique affiliate link takes customers directly to the contact form.\n\nCustomers submit their requirements and select a telephone or online consultation.\n\nThe attributed enquiry appears within your dashboard, and the administrator assigns the appropriate follow-up.",
+      "order": 80,
+      "published": true,
+      "removed": false,
+      "platform": ""
+    },
+    {
+      "id": "social-training-009",
+      "section": "social_training",
+      "title": "Learn from results",
+      "body": "Review relevant views, watch time, engagement, link clicks and enquiries. Test different hooks and improve your content. Focus on reaching the right audience rather than paying for views.",
+      "order": 90,
+      "published": true,
+      "removed": false,
+      "platform": ""
+    },
+    {
+      "id": "profile-guidance-001",
+      "section": "profile_guidance",
+      "title": "Suggested profile description",
+      "body": "Helping businesses simplify operations, connect systems and automate workflows.\n\nTechnology designed around how you work.\n\nEnquire here: [Unique affiliate link]",
+      "order": 10,
+      "published": true,
+      "removed": false,
+      "platform": ""
+    }
+  ]
+}
