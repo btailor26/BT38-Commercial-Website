@@ -38,7 +38,7 @@ const publicTerms=s=>s?{enabled:!!s.enabled,version:s.version,commission_bps:s.c
 const snapshotTerms=s=>({commission_model:s.commission_model,commission_bps:s.commission_bps,terms_version:s.version,hold_days:s.hold_days,payout_days:s.payout_days,agreement_id:s.agreement_id||null,agreement_reference:s.agreement_reference||null,document_hash:s.document_hash||null});
 export async function permissionSnapshot(store,user,origin){
  const a=await partnerAccess(store,user),code='BT38-'+(await hash(user)).slice(0,20).toUpperCase();
- const active=a.activeAgreements,links=active.filter(g=>g.model!=='bt38_warm_lead').slice(0,1).map(g=>({agreement_id:g.id,reference:g.reference,url:origin+'/contact?ref='+code}));
+ const active=a.activeAgreements,links=active.filter(g=>g.model!=='bt38_warm_lead').slice(0,1).map(g=>({agreement_id:g.id,reference:g.reference,url:(origin||'https://www.bt38inv.com')+'/contact?ref='+code}));
  return {resources:learningSections(a),application:a.application?{...applicationView(a.application),permissions_by_model:Object.fromEntries(active.map(g=>[g.model,effectivePermissions(a.application,g.model,active)]))}:null,agreements:a.agreements.map(agreementView),access:{active:a.active,reason:a.reason,model:a.modelId||null,models:active.map(g=>g.model),model_label:active.length?active.map(g=>g.commission_bps/100+'% '+MODELS[g.model].label.replace(/^\d+% /,'')).join(' / '):a.model?.label||null,commission_bps:a.model?.bps||null},agreement_links:links,link:links[0]?.url||null};
 }
 const matching=async(store,prefix,path,value)=>store.matching?store.matching(prefix,path,value):(await scan(store,prefix)).filter(r=>path.split('.').reduce((v,k)=>v?.[k],r)===value);
