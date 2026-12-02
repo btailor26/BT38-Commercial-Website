@@ -595,18 +595,8 @@
       "id": "warm-leads-008",
       "section": "warm_leads",
       "title": "Confirm requirements",
-      "body": "Summarise what you heard, ask whether anything is missing and explain that the proposed workflow breakdown will be prepared for review.",
+      "body": "You mentioned [requirement]. Could you walk me through the process from the moment an order or enquiry arrives until it is completed? Which systems and team members are involved?\n\nSummarise what you heard, ask whether anything is missing and explain that the proposed workflow breakdown will be prepared for review.",
       "order": 80,
-      "published": true,
-      "removed": false,
-      "platform": ""
-    },
-    {
-      "id": "warm-leads-009",
-      "section": "warm_leads",
-      "title": "Confirm requirements",
-      "body": "You mentioned [requirement]. Could you walk me through the process from the moment an order or enquiry arrives until it is completed? Which systems and team members are involved?",
-      "order": 90,
       "published": true,
       "removed": false,
       "platform": ""

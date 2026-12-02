@@ -1,5 +1,5 @@
 import {OFFERS,PACKAGE_COMPARISON} from './commercial-terms.js';
-import {contentEvent} from './account-content.js';
+import {contentEvent,accountContentApi} from './account-content.js';
 import {learningSections} from './partner-learning-policy.js';
 import {effectivePermissions} from './partner-policy.js';
 import {agreementView,templateView} from './partner-agreements.js';
@@ -7,7 +7,6 @@ import {messageProjection} from './messaging.js';
 import {salesView} from './sales-api.js';
 import {partnerAccess,MODELS,applicationView,modelTerms,salesModels,hash,allowsPermission} from './partner-policy.js';
 import {saveApplication} from './partner-applications.js';
-import {TRAINING} from './portal-ui.js';
 import {scan,eventStream} from './commercial-events.js';
 export const STAGES=['submitted','under_review','qualified','contacted','requirements_discussed','quotation_preparing','quotation_issued','decision_pending','project_approved','payment_received','in_progress','completed','accepted','clearance','commission_approved','commission_paid'];
 export const LABELS={submitted:'Referral submitted',under_review:'Under review',qualified:'Qualified opportunity',contacted:'Customer contacted',requirements_discussed:'Requirements discussed',quotation_preparing:'Quotation being prepared',quotation_issued:'Quotation issued',decision_pending:'Customer decision pending',project_approved:'Project approved',payment_received:'Payment received',in_progress:'Project in progress',completed:'Project completed',accepted:'Customer acceptance confirmed',clearance:'Commission clearance period',commission_approved:'Commission approved',commission_paid:'Commission paid',duplicate:'Duplicate referral',not_qualified:'Not qualified',declined:'Customer declined',cancelled:'Project cancelled',refunded:'Payment refunded',disputed:'Commission disputed'};
@@ -52,7 +51,7 @@ export async function commercialApi(req,env,url,h,options={}){const user=uid(req
  try{
  if(path==='/api/portal/partner/payment-preference'&&req.method==='POST'){const d=await h.body(req),methods=['paypal','bank_transfer','international_transfer','other'];if(!methods.includes(d.method)||typeof (d.comments||'')!=='string'||(d.comments||'').length>500||(d.method==='other'&&!(d.comments||'').trim())||/(?:iban|sort[ -]?code|account[ -]?number|password|card[ -]?number)\s*[:=]|\b\d{8,}\b/i.test(d.comments||''))return h.json({error:'Choose a method; Other requires comments. Do not enter account or bank details.'},400);const key='referrals/profiles/'+await h.digest(user)+'.json',old=await env.BUCKET.get(key);if(!old)return h.json({error:'Partner profile not found.'},404);const profile=await old.json(),preference={method:d.method,comments:d.method==='other'?d.comments.trim():'',updated_at:new Date().toISOString()};if(await env.BUCKET.put(key,JSON.stringify({...profile,payment_preference:preference}),{onlyIf:{etagMatches:old.etag}})===null)return h.json({error:'Profile changed. Retry.'},409);return h.json({payment_preference:preference});}
  if(path==='/api/portal/partner/permissions'&&req.method==='GET')return h.json(await permissionSnapshot(env.BUCKET,user,url.origin));
- if(path==='/api/portal/partner/training'&&req.method==='GET'){const access=await partnerAccess(env.BUCKET,user);return access.active?h.json({items:TRAINING,sections:learningSections(access)}):h.json({error:access.reason},403);}
+ if(path==='/api/portal/partner/training'&&req.method==='GET'){const access=await partnerAccess(env.BUCKET,user);if(!access.active)return h.json({error:access.reason},403);const canonical=new URL(url);canonical.searchParams.set('section','training');return accountContentApi(req,env,canonical,h);}
  if(path.endsWith('/events')&&req.method==='GET')return eventStream(req,env,{user,admin:!!admin&&adminPath,view:url.searchParams.get('view')==='customer'?'customer':'partner',project:projectEvent});
  if(path==='/api/portal/partner/profile'&&req.method==='POST')return await saveApplication(req,env,h,user);
  if(path==='/api/portal/partner'&&req.method==='GET'){

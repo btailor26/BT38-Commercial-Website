@@ -32,4 +32,5 @@ jobs:
             artifacts/public-frontend/
             artifacts/account-alignment/
             artifacts/managed-resources/
+            artifacts/partner-administration/
           if-no-files-found: warn

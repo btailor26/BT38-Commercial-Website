@@ -1,3 +1,5 @@
+import {seedApprovedContent} from '../worker/account-content.js';
+import {eventStore} from '../worker/commercial-events.js';
 import {issueAcceptFixture} from './agreement-fixtures.mjs';
 import assert from 'node:assert/strict';
 import {mkdtemp,rm} from 'node:fs/promises';
@@ -20,7 +22,7 @@ async function json(path,cookie=alice){const r=await call(path,'GET',undefined,c
 const upload=(name,bytes,cookie=alice,extra={})=>call('/api/portal/partner/documents','POST',bytes,cookie,{'Content-Type':'application/octet-stream','X-File-Name':encodeURIComponent(name),'X-Document-Id':crypto.randomUUID(),'X-Document-Purpose':'CV / résumé',...extra});
 const intro=()=>({id:crypto.randomUUID(),company:'Buyer '+crypto.randomUUID(),name:'Buyer',email:crypto.randomUUID()+'@buyer.invalid',phone:'',country:'GB',website:'',service:'Software',requirements:'Defined business requirement',description:'Qualified introduction',additional_notes:'',authorised:true});
 let originalFetch=globalThis.fetch;
-try{
+try{await seedApprovedContent(eventStore(env.BUCKET));
  const legacy={name:'Existing saved profile',owner:'google:alice',email:'alice@gmail.com',created_at:'2026-01-01T00:00:00Z',custom_saved:'retained'};await env.BUCKET.put('referrals/profiles/'+await hash('google:alice')+'.json',JSON.stringify(legacy));
  let snapshot=await json('/api/portal/partner');assert.equal(snapshot.application,null);assert.equal(snapshot.access.active,false);assert.equal(snapshot.profile.custom_saved,'retained');
  assert.equal((await call('/api/portal/referrals','POST',intro())).status,403);assert.equal((await call('/api/referral/register','POST',{accepted:true,version:'unpublished',name:'Alice'})).status,403);assert.equal((await call('/api/portal/partner/training')).status,403);
