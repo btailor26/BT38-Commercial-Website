@@ -5,7 +5,7 @@ import {hash,jsonRecord} from './partner-policy.js';
 import {scan} from './commercial-events.js';
 import {privateObjects} from './private-objects.js';
 const types={pdf:'application/pdf',doc:'application/msword',docx:'application/vnd.openxmlformats-officedocument.wordprocessingml.document',txt:'text/plain',rtf:'application/rtf',jpg:'image/jpeg',jpeg:'image/jpeg',png:'image/png'};
-const purposes=['CV / résumé','Company profile','Business proposal','Portfolio','Case study','Supporting document'];
+const purposes=['CV / résumé','Company profile','Business proposal','Portfolio','Case study','Supporting document','Technical quotation','Technical project scope','Management agreement'];
 export const uploadLimits=env=>({bytes:Math.min(20*1024*1024,Math.max(1024,Number(env.PARTNER_UPLOAD_MAX_BYTES)||10*1024*1024)),count:Math.min(10,Math.max(1,Number(env.PARTNER_UPLOAD_MAX_FILES)||5))});
 function fail(message,status=400){const e=Error(message);e.status=status;throw e;}
 export const nameOf=name=>String(name||'').normalize('NFKC').replace(/[\u0000-\u001f\u007f/\\<>:"|?*\u202a-\u202e\u2066-\u2069]/g,'_').slice(0,160);

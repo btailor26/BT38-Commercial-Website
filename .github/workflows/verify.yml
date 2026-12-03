@@ -33,4 +33,5 @@ jobs:
             artifacts/account-alignment/
             artifacts/managed-resources/
             artifacts/partner-administration/
+            artifacts/partnership-extension/
           if-no-files-found: warn

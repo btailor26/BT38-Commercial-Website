@@ -34,6 +34,7 @@ export async function messagingApi(req,env,url,h){const user=req.headers.get('oa
  if(!user||!email)return h.json({error:'Sign in with Google to continue.'},401);if(adminPath&&!admin)return h.json({error:'Administrator access required.'},403);if(!['partner','customer'].includes(workspace))return h.json({error:'Choose a workspace.'},400);if(req.method!=='GET'&&req.headers.get('origin')!==url.origin)return h.json({error:'Invalid origin.'},403);
  try{const store=env.BUCKET,path=url.pathname;
  if(path.endsWith('/events')&&req.method==='GET')return eventStream(req,env,{user,admin:adminPath,view:workspace,project:messageProjection});
+ if(req.method==='GET'&&url.searchParams.get('conversation_id')){const t=await accessible(store,url.searchParams.get('conversation_id'),user,adminPath,workspace,url.searchParams.get('recipient_owner')),messages=[];for(const m of await scan(store,messagePrefix(t.id)))if(await partnerMessageVisible(store,t,m,user,workspace,adminPath))messages.push(messageView(m,adminPath,user));return h.json({threads:[{...t,ticket_reference:ticketReference(t)}],messages,receipts:[await jsonRecord(store,await receiptKey(t,user))].filter(Boolean)});}
  if(req.method==='GET'){const started=new Date().toISOString()+'|';let threads=await scan(store,adminPath?'messages/threads/':root(workspace,await hash(user)));
  if(!adminPath&&workspace==='partner')threads.push(...await sharedThreads(store,user));
  const apps=adminPath?await scan(store,'referrals/applications/'):workspace==='partner'?[await jsonRecord(store,await appKey(user))].filter(Boolean):[];

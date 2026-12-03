@@ -1,3 +1,4 @@
+import {technicalClient} from './technical-client.js';
 import {learningClient} from './learning-client.js';
 import {accountContentApi} from './account-content.js';
 import {customerClient,adminCustomerClient} from './customer-client.js';
@@ -67,6 +68,7 @@ async function api(req,env,url){
 }
 export default {async scheduled(_controller,env,ctx){if(!env.WEBSITE_DATABASE_URL)return;const legacy=env.BUCKET,privateStore=env.PRIVATE_UPLOADS||(typeof legacy?.head==='function'?legacy:undefined);const task=purgeDocuments({...env,PRIVATE_UPLOADS:privateStore,BUCKET:eventStore(new NeonRecordStore(env.WEBSITE_DATABASE_URL,legacy))});if(ctx?.waitUntil)ctx.waitUntil(task);else await task;},async fetch(req,env,ctx){const url=new URL(req.url);try{
  if(url.pathname==='/sales.js')return new Response('('+salesClient.toString()+')();',{headers:{...HEADERS,'Content-Type':'application/javascript'}});
+ if(url.pathname==='/technical-projects.js')return new Response('('+technicalClient.toString()+')();',{headers:{...HEADERS,'Content-Type':'application/javascript'}});
  if(url.pathname==='/messages.js')return new Response('('+messageClient.toString()+')();',{headers:{...HEADERS,'Content-Type':'application/javascript'}});
  if(url.pathname==='/admin-workspace.js')return new Response('('+adminClient.toString()+')();('+partnerManagementClient.toString()+')();',{headers:{...HEADERS,'Content-Type':'application/javascript'}});
  if(url.pathname==='/account-content.js')return new Response('('+learningClient.toString()+')();',{headers:{...HEADERS,'Content-Type':'application/javascript'}});
