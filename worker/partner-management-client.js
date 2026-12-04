@@ -3,7 +3,7 @@ const root=document.querySelector('#administrator-workspace');if(!root)return;co
 let extrasLoading=null;let reviewRequest=null;let apps=[],agreements=[],templates=[],models={},commercial={referrals:[],entries:[]},settings={},selected='',ready=false,storageConfigured=false,scannerConfigured=false,automatic=[];
 const api=async(path,method='GET',body)=>{const r=await fetch(path,{method,credentials:'same-origin',headers:method==='GET'?{}:{'Content-Type':'application/json'},...(body?{body:JSON.stringify(body)}:{})}),d=await r.json();if(!r.ok)throw Error(d.error||'Request failed.');return d;};
 const ownerQuery=owner=>'owner='+encodeURIComponent(owner),key=(a,suffix='')=>'/api/admin/partners/agreements/'+a.id+suffix+'?'+ownerQuery(a.owner);
-const patch=(list,item,id='id')=>{const i=list.findIndex(a=>a[id]===item[id]);if(i<0)list.push(item);else list[i]=item;};
+const patch=(list,item,id='id')=>{const i=list.findIndex(a=>a[id]===item[id]);if(i<0)list.push(item);else list[i]=id==='owner'?{...list[i],...item}:item;};
 const fields=(name,label,value='',type='text')=>'<label class="field">'+label+(type==='textarea'?'<textarea name="'+name+'" maxlength="6000">'+esc(value)+'</textarea>':'<input name="'+name+'" type="'+type+'" value="'+esc(value)+'">')+'</label>';
 const modelOptions=()=>Object.entries(models).map(([id,m])=>'<option value="'+id+'">'+esc(m.label)+'</option>').join('');
 const openSection=id=>root.querySelector('[data-admin-section="'+({leads:'projects',commercial:'payments',sales:'projects',applications:'partners'}[id]||id)+'"]').click();
