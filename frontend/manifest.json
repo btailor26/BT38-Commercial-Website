@@ -126,7 +126,7 @@
     "/": {
       "id": "home",
       "file": "frontend/pages/home.html",
-      "sha256": "a0fb5e69ff68d52c29342e8b5172ef75d0e70d11de617856e42d7ff04afe8cbd"
+      "sha256": "08adc51979e61a5e14994ba2e490e2fdc26292ed97e1f716c4e3a2e3ee1a707a"
     },
     "/solutions": {
       "id": "solutions",
@@ -155,7 +155,8 @@
     "Slideshow arrows removed as instructed; native pointer gestures, dots and keyboard retained.",
     "Existing contact validation, attribution and audit checkout bindings retained.",
     "Preview-only forms and manually duplicated chat answers replaced with real production handlers.",
-    "Chat is lazy-loaded; public information is extracted from the rendered approved source during build."
+    "Chat is lazy-loaded; public information is extracted from the rendered approved source during build.",
+    "Approved audit introductory pricing: planned £199 standard price, £99 payable, 50% off; other packages unchanged."
   ],
   "rollback_release": "Fly v30 / deployment-01M8EXZWHR349BSDHDE1V37HE8"
 }
