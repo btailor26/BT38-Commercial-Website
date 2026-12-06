@@ -35,4 +35,5 @@ jobs:
             artifacts/partner-administration/
             artifacts/partnership-extension/
             artifacts/partnership-alignment/
+            artifacts/pricing-extension/
           if-no-files-found: warn

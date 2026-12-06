@@ -9,3 +9,8 @@ const launch=document.getElementById('btchat-launch');let loaded;
 launch?.addEventListener('click',async()=>{try{loaded??=import('/assets/chat.js');const chat=await loaded;chat.toggle();}catch{loaded=null;launch.textContent='Chat unavailable — use Contact';launch.onclick=()=>location.assign('/contact');}});
 
 const consultation=document.querySelector('[name=consultation_preference]'),telephone=document.querySelector('[name=phone]');if(consultation&&telephone)consultation.addEventListener('change',()=>{telephone.required=consultation.value==='telephone';});
+
+const customerType=document.querySelector('[name=customer_type]'),company=document.querySelector('[name=company]');if(customerType&&company)customerType.onchange=()=>{company.required=customerType.value==='business';};
+// Keep the selected approved service when entering the existing enquiry form from pricing.
+const requestedService=params.get('service'),serviceSelect=document.querySelector('#quote-form [name=service]');
+if(serviceSelect&&['Bespoke quotation','Business Systems Audit','Essential System','Connected System','Complete Bespoke Build'].includes(requestedService)){if(![...serviceSelect.options].some(o=>o.value===requestedService))serviceSelect.add(new Option(requestedService,requestedService));serviceSelect.value=requestedService;}

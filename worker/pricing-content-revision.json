@@ -1,0 +1,17 @@
+{
+  "version": "pricing-2026-12-v2",
+  "items": [
+    {
+      "id": "cold-calling-012",
+      "section": "cold_calling",
+      "previous_body": "Would you be open to discussing that with our team? The £99 Business Systems Audit includes a 60-minute consultation, written recommendations within three working days of the consultation and one month of clarification support. Development is separate.",
+      "body": "The £99 Business Systems Audit includes a 60-minute consultation, investigation of your objectives, budget, systems, subscriptions and alternatives, written recommendations within three working days and a private recorded video walkthrough. Recommendations can be implemented independently or through a separately agreed quotation. The revised audit includes no ongoing support entitlement; historical purchases retain their original terms."
+    },
+    {
+      "id": "objections-014",
+      "section": "objections",
+      "previous_body": "It includes a 60-minute consultation, written recommendations within three working days and one month of clarification. Implementation is separate.",
+      "body": "The £99 Business Systems Audit includes a 60-minute consultation, investigation of your objectives, budget, systems, subscriptions and alternatives, written recommendations within three working days and a private recorded video walkthrough. Recommendations can be implemented independently or through a separately agreed quotation. The revised audit includes no ongoing support entitlement; historical purchases retain their original terms."
+    }
+  ]
+}

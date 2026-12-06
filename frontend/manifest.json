@@ -5,6 +5,11 @@
       "name": "BT38-chat-aligned-preview.html",
       "sha256": "05a8697a136e4724cc01b151d1b8d75db099bceb3044b43a1bba02255570ba9b",
       "library_file_id": "libfile_0a7f238863248191bf0bbe02b75a5b88"
+    },
+    {
+      "name": "bt38-pricing-preview-v2.html",
+      "sha256": "65a92239f834a5ec40b97169987fd7e18d9b246e2b60afe530ecab10d8f55d36",
+      "library_file_id": "libfile_0b992a7a40788191b98e0bda1a775db9"
     }
   ],
   "assets": {
@@ -121,27 +126,27 @@
     "/": {
       "id": "home",
       "file": "frontend/pages/home.html",
-      "sha256": "b62cc66279e150ee3c8861c7b4f63d0f49020f4d97a0c15dadaf37185dd5ba7a"
+      "sha256": "a0fb5e69ff68d52c29342e8b5172ef75d0e70d11de617856e42d7ff04afe8cbd"
     },
     "/solutions": {
       "id": "solutions",
       "file": "frontend/pages/solutions.html",
-      "sha256": "f656a506d505184b09140c7967b607d416a180ae734235cd81f19c495c774879"
+      "sha256": "da15a6c48d0eec7ba6f6c5a20c7f04d28a7cd48cbdf442b8367f9921df2183ad"
     },
     "/contact": {
       "id": "contact",
       "file": "frontend/pages/contact.html",
-      "sha256": "f962412454f69478b6d99a01f5a4ceaf304b099372fc143697fcfaffa7b00ddb"
+      "sha256": "7f0c43b267cebabcd0b6f68308cf4ca4f5c8f279f359aba2618a786fa59c2159"
     },
     "/login": {
       "id": "login",
       "file": "frontend/pages/login.html",
-      "sha256": "e5e90c0f6381e31533a78178caa046b8ae5021fd143898a5ff6bdd625b64ddbe"
+      "sha256": "d0cf34a644bac14a0be1e3498a7aa9f01c85b2ee4e2762882fab173b7d0b72d1"
     },
     "/work-with-us": {
       "id": "work-with-us",
       "file": "frontend/pages/work-with-us.html",
-      "sha256": "164accfd3488077d86a9d5292dffc37c4b33df5c1abe915f61944e35c49e918e"
+      "sha256": "ba1c8efa32246b973952a80300c3064afda8a9b27537e3430dee994a14e21515"
     }
   },
   "approved_adjustments": [
