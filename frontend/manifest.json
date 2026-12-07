@@ -126,7 +126,7 @@
     "/": {
       "id": "home",
       "file": "frontend/pages/home.html",
-      "sha256": "08adc51979e61a5e14994ba2e490e2fdc26292ed97e1f716c4e3a2e3ee1a707a"
+      "sha256": "2277e56340d0d7e48240a586f31761020425c191ac8219f43c356948b4a596d8"
     },
     "/solutions": {
       "id": "solutions",
