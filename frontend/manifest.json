@@ -141,7 +141,7 @@
     "/login": {
       "id": "login",
       "file": "frontend/pages/login.html",
-      "sha256": "51008e1290a7a0dc8d125bc652624d882c9bb8c69e4c3fceea28fd29799d560e"
+      "sha256": "d385f166fc0946194beed612f2a5b19df47fc4abb10094183464c34e84c0f1c3"
     },
     "/work-with-us": {
       "id": "work-with-us",

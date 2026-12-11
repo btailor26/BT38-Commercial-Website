@@ -5,7 +5,7 @@ Audited live and branch baseline: `9aed6514c37413ce1299e806c9f83866cec04e4f`.
 
 ## Status and root-cause evidence
 
-The reported physical Android failure is **not yet signed off**. The owner confirms that both dots and swipes fail while Chat with BT38 works. No physical Android phone or iPhone is connected to this test environment. The phone model, Chrome version, affected-device console/network trace remain unavailable. The owner also confirmed that the dots still fail in Incognito. Do not present browser emulation as a verified repair of that device's complete failure.
+The reported Samsung Note 9 and desktop failure is **not yet signed off**. The owner confirms that both dots and swipes fail while Chat with BT38 works. No physical Android phone or iPhone is connected to this test environment. The phone is a Samsung Note 9. Its Chrome version and affected-device console/network trace remain unavailable. The owner also confirmed that the dots still fail in Incognito. Do not present browser emulation as a verified repair of that device's complete failure.
 
 Read-only live checks established:
 
@@ -58,7 +58,7 @@ All tests use isolated temporary records. No production database query or mutati
 
 ## Remaining physical-device verification
 
-The complete Android-specific cause remains open until the affected browser can be examined or its model/version and console/network evidence are available. The revised source has not been deployed, so no statement that the live site now contains these corrections is made. After separately approved deployment, retest all six dots, both swipe directions, vertical scrolling, ordinary CTA taps and both mailto locations on the actual Android phone and iPhone before final physical-device sign-off.
+The complete reported carousel-init failure remains open until the affected browser can be examined or its model/version and console/network evidence are available. The revised source has not been deployed, so no statement that the live site now contains these corrections is made. After separately approved deployment, retest all six dots, both swipe directions, vertical scrolling, ordinary CTA taps and both mailto locations on the actual Android phone and iPhone before final physical-device sign-off.
 
 ## Modified files
 
@@ -88,3 +88,11 @@ The complete Android-specific cause remains open until the affected browser can 
 ## Local verification receipt
 
 All 22 backend suites, the standalone build/syntax validation, all seven browser suites (including the new Chromium/WebKit coverage), the source-integrity check and the independent four-width public visual/functional suite passed locally. GitHub verification for the exact final commit is recorded in the handover receipt. The root-cause/physical-device limitation above remains open even when these automated checks pass.
+
+## Connected desktop reproduction and visual review
+
+The connected Chrome browser subsequently reproduced the owner's report on the actual live site: six dots were visible; clicking Show slide 2 left its `aria-current` false and slide 1 unchanged. A fresh tab repeated the result. Ordinary native link navigation to Solutions worked, and Home's `aria-current=page` showed that public-navigation initialisation had run. The carousel script element was present and the document complete. The captured browser log contained extension message-channel errors, but no evidenced carousel startup exception; these extension errors are not asserted as the website root cause. This supersedes any inference that the wider failure is confined to Android or cannot be reproduced on a desktop. The owner also confirms the PC failure.
+
+The exact startup/delivery fault still requires the affected desktop Console/Network error. The live script's presence in HTML and the successful headless/proxy tests do not prove its successful execution in the affected browser. Do not label this complete merely because GitHub passes.
+
+Screenshot review found inherited global `aside` sidebar styling compressing the newly added signup message into columns. The message now uses a normal content block, preserving existing sidebar styles. Added assertions require the heading, paragraph and mail link to stack in reading order with readable widths. Native-scroll tests also wait for preceding inertial scrolling to settle before resetting their next gesture's start position; the required scroll/slide assertions are retained. Updated screenshots verify the readable mobile result.
