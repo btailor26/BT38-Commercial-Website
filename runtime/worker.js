@@ -15,7 +15,8 @@ export default {async scheduled(controller,env,ctx){return application.scheduled
  const trustedRequest=new Request(request,{headers});
  if(url.pathname==='/api/storage/import'&&(!who||!env.ADMIN_EMAIL||who.email.toLowerCase()!==env.ADMIN_EMAIL.toLowerCase()))return Response.json({error:'Administrator access required.'},{status:403});
  const response=await application.fetch(trustedRequest,env,context);
- if(/text\/html|application\/javascript/.test(response.headers.get('Content-Type')||'')){
+ // 304/204 responses are bodyless. Never reconstruct them with even an empty string body.
+ if(response.body!==null&&/text\/html|application\/javascript/.test(response.headers.get('Content-Type')||'')){
   const h=new Headers(response.headers);h.delete('Content-Length');
   const html=(await response.text()).replaceAll('Sign in with ChatGPT','Sign in with Google');
   return new Response(html,{status:response.status,headers:h});
