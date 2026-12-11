@@ -66,7 +66,7 @@ jobs:
       - run: npm run build
       - run: npm run validate
       - name: Install isolated UI test browser
-        run: npx playwright install --with-deps chromium
+        run: npx playwright install --with-deps chromium webkit
       - name: Verify partner administration and acceptance on desktop and mobile
         run: npm run test:ui
       - name: Verify approved public frontend before production deployment

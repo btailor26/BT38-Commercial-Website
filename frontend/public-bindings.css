@@ -13,3 +13,5 @@ body>header{position:sticky;top:0;z-index:1000}html{scroll-padding-top:var(--hea
  #home .opening-visual{height:290px}
  #home .slide:not(.opening-slide)>.photo{height:290px;min-height:290px;max-height:290px}
 }
+
+.sales-enquiries{margin-top:24px}.sales-enquiries h3{font-size:18px}.sales-enquiries a,.general-enquiries a{overflow-wrap:anywhere;text-decoration:underline}

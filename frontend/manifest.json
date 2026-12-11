@@ -126,27 +126,27 @@
     "/": {
       "id": "home",
       "file": "frontend/pages/home.html",
-      "sha256": "2277e56340d0d7e48240a586f31761020425c191ac8219f43c356948b4a596d8"
+      "sha256": "e351d4fb2f2c9069a680d3d1487afbd6fb74f9760f15fa920fc91587a8e70bea"
     },
     "/solutions": {
       "id": "solutions",
       "file": "frontend/pages/solutions.html",
-      "sha256": "da15a6c48d0eec7ba6f6c5a20c7f04d28a7cd48cbdf442b8367f9921df2183ad"
+      "sha256": "8b4d817cd3c6d3f8a350aa8dee3035219bec82b1de4dad17e9486a751efcd4a1"
     },
     "/contact": {
       "id": "contact",
       "file": "frontend/pages/contact.html",
-      "sha256": "7f0c43b267cebabcd0b6f68308cf4ca4f5c8f279f359aba2618a786fa59c2159"
+      "sha256": "a70604ea36a69dc360b6f81b199c74661f98a9687bdf43927d1829d1e5ffc188"
     },
     "/login": {
       "id": "login",
       "file": "frontend/pages/login.html",
-      "sha256": "d0cf34a644bac14a0be1e3498a7aa9f01c85b2ee4e2762882fab173b7d0b72d1"
+      "sha256": "51008e1290a7a0dc8d125bc652624d882c9bb8c69e4c3fceea28fd29799d560e"
     },
     "/work-with-us": {
       "id": "work-with-us",
       "file": "frontend/pages/work-with-us.html",
-      "sha256": "ba1c8efa32246b973952a80300c3064afda8a9b27537e3430dee994a14e21515"
+      "sha256": "1703bec5be4cc94d65f3db494f694d8fe8a2a04ee8dc3c82a9522e12eedd8183"
     }
   },
   "approved_adjustments": [
@@ -156,7 +156,7 @@
     "Existing contact validation, attribution and audit checkout bindings retained.",
     "Preview-only forms and manually duplicated chat answers replaced with real production handlers.",
     "Chat is lazy-loaded; public information is extracted from the rendered approved source during build.",
-    "Approved audit introductory pricing: planned £199 standard price, £99 payable, 50% off; other packages unchanged."
+    "Approved audit introductory pricing: planned \u00a3199 standard price, \u00a399 payable, 50% off; other packages unchanged."
   ],
   "rollback_release": "Fly v30 / deployment-01M8EXZWHR349BSDHDE1V37HE8"
 }

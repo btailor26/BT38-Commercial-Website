@@ -16,7 +16,7 @@ jobs:
       - run: npm run build
       - run: npm run validate
       - name: Install isolated UI test browser
-        run: npx playwright install --with-deps chromium
+        run: npx playwright install --with-deps chromium webkit
       - name: Verify partner administration and acceptance on desktop and mobile
         run: npm run test:ui
 
@@ -36,4 +36,5 @@ jobs:
             artifacts/partnership-extension/
             artifacts/partnership-alignment/
             artifacts/pricing-extension/
+            artifacts/mobile-carousel/
           if-no-files-found: warn
